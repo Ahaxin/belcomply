@@ -1,0 +1,323 @@
+{
+  "modified": "2026-11-28",
+  "countries": [
+    {
+      "code": "DE",
+      "slug": "germany-packaging-epr",
+      "reviewed": "2026-11-28",
+      "sources": [
+        {"id":"de-changes","url":"https://www.verpackungsregister.org/en/i-want-to-know-what-changed-on-12-august-2026","en":"ZSVR — Changes from 12 August 2026","zh":"德国中央包装登记机构（ZSVR）：2026年8月12日起的变化"},
+        {"id":"de-registration","url":"https://www.verpackungsregister.org/en/registration/find-out-about-registrations","en":"ZSVR — Registration in LUCID","zh":"ZSVR：LUCID注册说明"},
+        {"id":"de-ar","url":"https://www.verpackungsregister.org/en/knowledge-bases/authorising-a-representative","en":"ZSVR — Authorising a representative","zh":"ZSVR：授权代表说明"},
+        {"id":"de-system","url":"https://www.verpackungsregister.org/en/system-participation-data-reporting/overview","en":"ZSVR — System participation and data reporting","zh":"ZSVR：体系参与与数据申报"},
+        {"id":"de-public","url":"https://www.verpackungsregister.org/en/foundation-authority/public-registers","en":"ZSVR — Public registers","zh":"ZSVR：公开登记查询"}
+      ],
+      "en": {
+        "name":"Germany",
+        "title":"Germany Packaging EPR & LUCID Support | BelComply",
+        "description":"Selling packaged goods into Germany? BelComply helps US, UK and other sellers assess LUCID registration, system participation and EPR representation.",
+        "h1":"Germany packaging EPR registration and LUCID support",
+        "lead":"Prepare your German packaging compliance with BelComply. We help businesses from the US, UK and beyond identify the responsible producer, prepare LUCID and recycling-system documentation, and scope EPR authorised representation where required.",
+        "answer_title":"Do I need LUCID registration to sell into Germany?",
+        "answer":"If your business is the producer under Germany’s applicable packaging rules, LUCID registration is a distinct obligation. Packaging that is subject to system participation also needs the appropriate system contract and data reporting. A non-established direct-to-end-user producer must assess the German EPR representative requirement under the rules now in force.",
+        "facts_heading":"Germany packaging EPR at a glance",
+        "facts_caption":"Registration, system participation and representation are separate steps.",
+        "facts":[["Official register","LUCID, operated by ZSVR. Producer registration itself is free."],["Recycling system","Determine whether the packaging is subject to system participation; conclude the relevant agreement and report matching data."],["EPR representative","For qualifying non-established producers delivering directly to German end users, a German-established EPR representative is required; the producer's LUCID registration remains its own responsibility."],["Current framework","PPWR and Germany's Packaging Law Implementation Act (VerpackDG) apply from 12 August 2026."],["Evidence","LUCID registration and brand data, system agreement, reported quantities and applicable representation mandate."]],
+        "sections":[
+          {"id":"producer","heading":"Who is the producer for goods sold into Germany?","paragraphs":["Start with the entity and transaction rather than your Amazon store name or country of incorporation. Identify who first makes the packaged goods available in Germany under the current rules. Direct sales to German end users by a UK or US company and sales to a German wholesale buyer can involve different producer roles. Record who delivers to the end user and which business is identified on the invoice.","Map product packaging, grouped packaging and the shipping packaging supplied on each route. An online order may have a retail box, padding and a delivery carton; do not count the same material twice or overlook shipment materials. A fulfilment service holding your stock does not, by itself, establish who is responsible for every packaging component."]},
+          {"id":"lucid","heading":"LUCID registration is not a recycling contract","paragraphs":["The <a href=\"#source-de-registration\">ZSVR registration guidance</a> explains the process for identifying the producer and entering the required information in LUCID. Register with the correct legal entity and relevant brand details; do not borrow another company’s number, or assume a marketplace account is itself registration. A producer that is already registered should check and update its existing record rather than start a duplicate.","System participation is another step. Determine which packaging is subject to that requirement, arrange the relevant system agreement, and keep material-specific weights and reporting periods aligned with your LUCID submissions. The obligation may differ for packaging not subject to system participation, for example certain transport packaging. Review the <a href=\"#source-de-system\">official system-participation and reporting guidance</a> before treating every kilogram alike."]},
+          {"id":"representation","heading":"Germany EPR authorised representative after 12 August 2026","paragraphs":["The <a href=\"#source-de-changes\">ZSVR's updated guidance</a> explains Germany's move to VerpackDG and PPWR on 12 August 2026. Under the new framework a non-established producer directly supplying German end users that falls within the representative requirement must appoint an eligible representative established in Germany before making that packaging available.","The appointment and the producer registration must be handled separately. In the <a href=\"#source-de-ar\">ZSVR representative process</a>, a written mandate in German and confirmation by the representative are required. The producer remains responsible for its personal LUCID registration and changes to its producer master data. The representative performs the obligations covered by the mandate, including applicable system participation and data reporting. Check the precise role of the parties before agreeing a quote."]},
+          {"id":"documents","heading":"What to prepare for a German packaging EPR quotation","paragraphs":["Prepare your legal business name and address, commercial register details, current LUCID record if any, brands, sales destinations, direct or distributor sales route, and the annual packaging weights by material. Identify whether retail packaging is already supplied under a contract and who supplies your delivery packaging. We can work from existing reports to identify gaps and distinguish registration assistance from ongoing declarations.","For marketplace verification, reconcile the seller legal name with the producer record, confirm the correct registration and relevant packaging obligations, and save the current system evidence. The <a href=\"#source-de-public\">public LUCID register</a> helps check the registered producer and brands. A public result is not proof that all system fees have been paid or all data reports filed."]},
+          {"id":"cost","heading":"How Germany packaging EPR fees and renewals work","paragraphs":["LUCID registration has no ZSVR registration charge. Recycling-system fees depend on the packaging subject to participation, its material mix and the agreement terms. Assistance with registration, preparing data, reporting or a required representative is separately scoped. Compare quotes by the entity, covered packaging, reporting periods, whether scheme fees are included, and what happens if sales volumes or brands change.","Keep declared material quantities reconciled with the system contract and review the applicable reporting schedule when it changes. Store the source weight estimates, invoices, system confirmations and updates to the LUCID record together. This allows your finance team and the seller-account owner to respond consistently to later requests for evidence."]}
+        ],
+        "scope_heading":"How BelComply can help with Germany packaging compliance",
+        "faq_heading":"Germany packaging EPR questions",
+        "faq":[["Can BelComply register my company in LUCID for me?","We can help prepare and check the information. The legally responsible producer must complete the registration itself; the EPR mandate does not transfer that registration obligation."],["Is a LUCID number enough for Amazon Germany?","A registration number is only one part of the legal evidence. Check your applicable system agreement, reporting, representative requirement and the marketplace’s current request."],["Can I use a French EPR number for Germany?","No. A French IDU does not substitute for the German packaging registration and applicable system obligations. Assess each destination separately."]],
+        "guide":["post-amazon-epr-verification","Amazon EPR verification guide"],
+        "final_heading":"Prepare your German sales route and packaging data.",
+        "final_copy":"Tell us your selling entity, LUCID status, sales channel and packaging materials so we can scope the next steps for Germany.",
+        "coverage":"LUCID, system participation, material reporting and German EPR representation assessed separately."
+      },
+      "zh": {
+        "name":"德国",
+        "title":"德国包装EPR注册、LUCID及授权代表服务 | BelComply",
+        "description":"向德国销售包装商品？BelComply协助核对LUCID注册、回收体系参与、包装材料申报及EPR授权代表义务，为美国、英国及其他跨境企业按实际销售路径制定服务方案。",
+        "h1":"德国包装EPR注册、LUCID及授权代表评估",
+        "lead":"BelComply协助来自美国、英国及其他国家的跨境企业梳理德国包装EPR义务，准备LUCID注册和回收体系所需资料，并评估正式EPR授权代表的适用条件。",
+        "answer_title":"销售到德国是否需要LUCID注册？",
+        "answer":"若企业依德国现行包装规则属于生产者，应独立完成LUCID注册。受体系参与义务约束的包装还需要相应回收体系合同和数据申报。对于未在德国设立且直接向德国最终用户供货的责任主体，还应核对现行授权代表要求。",
+        "facts_heading":"德国包装EPR要求速览",
+        "facts_caption":"注册、体系参与和授权代表是三个不同环节。",
+        "facts":[["官方注册","ZSVR运营的LUCID包装登记系统，生产者注册本身免费。"],["回收体系","确认包装是否需要参与体系，再签订相应合同及申报一致的数据。"],["EPR授权代表","符合条件的境外直接供货生产者须任命在德国设立的授权代表；LUCID注册仍由生产者承担。"],["现行规则","2026年8月12日起适用PPWR及德国VerpackDG包装法实施法。"],["需要留存","LUCID及品牌资料、体系合同、材料申报、适用的书面授权文件。"]],
+        "sections":[
+          {"id":"producer","heading":"谁是德国包装EPR的责任生产者？","paragraphs":["先从法律主体及交易路径判断，而不是仅看Amazon店名或公司所在地。核对谁依现行规则首次在德国投放包装商品、谁向最终用户销售、发票上是哪家公司。境外企业直销德国最终用户与供货给德国批发商，可能涉及不同责任主体。","整理商品包装、组合包装与配送包装。例如一个电商订单包括商品盒、缓冲材料与快递箱，应避免漏算配送包装或重复计算材料重量。第三方仓库或履约服务本身不能决定所有包装的责任归属。"]},
+          {"id":"lucid","heading":"LUCID注册与回收体系合同有什么区别？","paragraphs":["依据<a href=\"#source-de-registration\">ZSVR注册说明</a>，以正确生产者主体及相关品牌信息完成LUCID登记。已有注册的企业应先核查和更新现有记录，不能借用其他公司的编号，也不要无必要地重复注册。","对于需参与回收体系的包装，应签订对应合同并申报包装材料和重量；与LUCID申报的材料、重量及期间保持一致。部分运输包装可能不属于体系参与义务，应分类确认。详见<a href=\"#source-de-system\">官方体系参与与申报说明</a>。"]},
+          {"id":"representation","heading":"2026年8月12日以后德国EPR授权代表要求","paragraphs":["根据<a href=\"#source-de-changes\">ZSVR新规则说明</a>，德国自2026年8月12日起进入VerpackDG与PPWR并行的框架。未在德国设立、直接向德国最终用户供货且纳入代表义务的生产者，须在投放包装之前委任符合条件的德国当地EPR代表。","授权与登记须分别处理。<a href=\"#source-de-ar\">ZSVR授权代表流程</a>要求德文书面委托及代表确认。生产者的LUCID注册及主体基础资料更新不能转移给代表；授权范围内的其他义务，例如适用的体系参与及数据申报，则由代表依法履行。报价前应确认各方责任及所需委托。"]},
+          {"id":"documents","heading":"德国包装EPR报价前准备哪些资料？","paragraphs":["准备企业注册名称、地址、主体登记信息、现有LUCID记录、品牌、目标市场、直销或经销路径，以及按材料统计的年度包装重量。还应注明商品包装是否已有体系合同、配送包装由谁提供。我们可依据已有资料梳理缺口，区分注册准备和后续申报服务。","核验平台信息时，应对比卖家名称和生产者主体，确认相关注册、体系证明及授权要求。<a href=\"#source-de-public\">LUCID公开查询</a>可核查生产者和品牌，但查得到编号不代表全部回收费用已经缴清或申报已经完成。"]},
+          {"id":"cost","heading":"德国包装EPR费用和后续申报如何规划？","paragraphs":["ZSVR的LUCID注册本身不收注册费。回收体系费用依适用包装重量、材料和合同条件变化；注册准备、数据整理、申报与正式授权代表服务应另行确认报价范围。比较报价时，应确认主体、覆盖包装、申报期间、是否包含体系费用及销量变化处理方式。","保留重量计算依据、发票、体系确认单和LUCID变更记录，并按适用日期更新申报数据。有利于财务人员、店铺负责人和合规人员日后统一回复平台及机构核验要求。"]}
+        ],
+        "scope_heading":"BelComply如何协助德国包装EPR合规？",
+        "faq_heading":"德国包装EPR常见问题",
+        "faq":[["BelComply能代我完成LUCID注册吗？","我们可协助整理和核对所需资料。法定义务生产者须自行完成LUCID注册，授权代表并不接管该项义务。"],["有LUCID号就能通过Amazon德国核验吗？","编号是合规证据的一部分，还需核对适用的体系合同、申报、授权代表及平台当前要求。"],["法国EPR编号能在德国使用吗？","不能以法国IDU替代德国包装注册和回收体系义务，应按各目的国分别核对。"]],
+        "guide":["post-amazon-epr-verification","Amazon EPR核验指南"],
+        "final_heading":"先确认德国销售路径和包装数据。",
+        "final_copy":"告诉我们企业主体、LUCID现状、销售渠道及包装材料，以便核对下一步德国服务。",
+        "coverage":"分别核对LUCID、回收体系参与、材料申报与德国EPR授权代表。"
+      }
+    },
+    {
+      "code":"FR",
+      "slug":"france-packaging-epr",
+      "reviewed":"2026-11-28",
+      "sources":[
+        {"id":"fr-idu","url":"https://filieres-rep.ademe.fr/identifiant-unique","en":"ADEME — Unique identification number (IDU)","zh":"ADEME：唯一识别号码IDU"},
+        {"id":"fr-public","url":"https://filieres-rep.ademe.fr/recherche-producteurs","en":"ADEME — Producer lookup","zh":"ADEME：生产者公开查询"},
+        {"id":"fr-household","url":"https://filieres-rep.ademe.fr/filieres-REP/filiere-EMPAP","en":"ADEME — Household packaging and paper stream","zh":"ADEME：家庭包装及纸类EPR"},
+        {"id":"fr-professional","url":"https://filieres-rep.ademe.fr/actualites/filiere-EPRO","en":"ADEME — Professional packaging EPR transition (17 November 2026)","zh":"ADEME：工商业包装EPR新体系（2026年11月17日）"},
+        {"id":"fr-mandate","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054403121/2026-10-19","en":"French Environmental Code — Article L541-10-9-1","zh":"法国环境法典第L541-10-9-1条"}
+      ],
+      "en":{
+        "name":"France",
+        "title":"France Packaging EPR, IDU & Mandate Support | BelComply",
+        "description":"Get France packaging EPR support for household and professional packaging, IDU registration evidence, declarations and mandate assessment for overseas sellers.",
+        "h1":"France packaging EPR, IDU registration and representative support",
+        "lead":"BelComply helps US, UK and other international sellers identify their French packaging EPR stream, prepare the information needed for an IDU and declarations, and assess whether a French-established representative is required.",
+        "answer_title":"What packaging EPR number do I need in France?",
+        "answer":"France uses an IDU (identifiant unique), issued by ADEME for an applicable EPR stream. Identify the producer, packaging category and relevant approved scheme first. Household packaging and the new professional packaging scheme must be assessed separately. A French IDU is not an EU-wide packaging registration.",
+        "facts_heading":"French packaging EPR at a glance",
+        "facts_caption":"Important IDU, scheme and representative checks for international sellers.",
+        "facts":[["Official identifier","ADEME's IDU; assigned for the relevant EPR stream through the national registration process."],["Household packaging","Assess the household packaging and paper stream (EMPAP) and applicable eco-organisation membership."],["Professional packaging","New professional packaging EPR scheme (EPRO) starts on 1 January 2027; check transition obligations and relevant producer route."],["Representation","Article L541-10-9-1 provides for a French-established written mandatary for applicable non-established producers, with specific statutory conditions."],["Evidence","Correct producer and stream, IDU, membership or approved individual-system evidence, declarations and mandate where required."]],
+        "sections":[
+          {"id":"producer","heading":"Which company has French packaging EPR responsibilities?","paragraphs":["Define the French sales flow before choosing the registration route. A UK retailer shipping directly to French consumers, a US brand supplying a French wholesaler and a seller delivering to a French professional end user are different cases. Identify the producer under the relevant stream, the seller on the invoice, the party bringing packaged goods into circulation and the intended end user. The marketplace's name alone does not establish the producer.","Classify the packaging at each level: packaging supplied with the product, grouping and shipping materials. Determine whether it falls within household packaging or the professional packaging scope for the period in question. Separately assess any product-based EPR requirements, rather than assuming a household packaging identifier covers the product itself."]},
+          {"id":"idu","heading":"How to obtain and verify a French IDU number","paragraphs":["The <a href=\"#source-fr-idu\">ADEME IDU guidance</a> distinguishes the producer and the registration route. Where a producer joins an approved eco-organisation, the organisation typically performs the relevant SYDEREP registration step and communicates the identifier. An approved individual system follows its own route. Use the legal entity that is actually responsible and check the relevant EPR stream when preparing the application.","Verify existing registration before applying again: the <a href=\"#source-fr-public\">ADEME producer search</a> provides a way to research identifiers. Check the entity, stream and current status rather than simply the string format. During a transition there can be restrictions on public availability of some records. A missing search result requires investigation rather than an immediate conclusion that the company has no valid registration."]},
+          {"id":"professional","heading":"France professional packaging EPR from January 2027","paragraphs":["The <a href=\"#source-fr-professional\">17 November 2026 ADEME announcement</a> identifies 1 January 2027 as the launch of the expanded professional packaging EPR scheme (EPRO). Producers within its scope should prepare their joining arrangements before the end of 2026, as recommended by ADEME. Existing catering-packaging arrangements have a transition into the new scheme. This is different from a general deadline for all household packaging sellers.","If your business supplies restaurants, retailers, warehouses or other business end users, map those packaging quantities separately from French household deliveries. Determine whether the packaging and recipient fall in the new scope, then check the applicable eco-organisation or approved individual-system route. Keep the transition period separate in your data records to avoid conflating prior catering arrangements and future professional packaging declarations."]},
+          {"id":"representation","heading":"Do overseas sellers need a French EPR representative?","paragraphs":["<a href=\"#source-fr-mandate\">Article L541-10-9-1 of the French Environmental Code</a> requires an applicable producer not established in France to designate a mandatary established in France by written mandate. The provision also describes a specific circumstance in which the requirement is deemed satisfied when a qualifying France-established person under Article L541-10-9 fulfils the relevant obligations.","Do not assume that an Amazon, fulfilment or distribution arrangement automatically satisfies those conditions. Provide the exact legal entities, mandates and contract terms so we can scope the appropriate route. A French EPR mandate relates to the applicable EPR responsibilities; it is not a general product-safety or VAT representation arrangement."]},
+          {"id":"cost","heading":"France EPR fees, declarations and evidence for your quote","paragraphs":["Prepare a packaging material and weight inventory, destination sales volumes, current IDU or membership record, business identity, expected volume for the next period and any marketplace request. The applicable scheme's tariff and category structure determine the environmental contribution. Service fees for preparing registration information, reporting or a mandate are not the same as the environmental contribution. An accurate quote needs both the category and scope.","For marketplace verification keep the IDU, entity record, stream and supporting documents in one file. Check which period your declaration covers and who submits it. Confirm the current reporting date with the appropriate approved scheme; a marketplace reminder is not necessarily the legal reporting deadline."]}
+        ],
+        "scope_heading":"How BelComply supports France packaging EPR",
+        "faq_heading":"France packaging EPR questions",
+        "faq":[["Does my household packaging IDU cover professional packaging in 2027?","Do not assume so. Identify the applicable stream and corresponding registration and declaration arrangements under the new professional scheme."],["Can I check a French IDU without a seller-platform login?","The ADEME producer search is an official public starting point. Confirm the legal entity and stream and investigate any missing record or transition issue."],["Does a France IDU cover Germany or Belgium?","No. France’s identifier relates to its EPR stream. Registration and scheme evidence for other countries must be assessed separately."]],
+        "guide":["post-amazon-epr-verification","Amazon EPR verification guide"],
+        "final_heading":"Prepare your French EPR and IDU requirements.",
+        "final_copy":"Share your household or professional sales routes, existing IDU and packaging data to scope the correct service.",
+        "coverage":"ADEME IDU, household packaging, professional packaging EPR transition and French mandate assessment."
+      },
+      "zh":{
+        "name":"法国",
+        "title":"法国包装EPR、IDU注册及授权代表服务 | BelComply",
+        "description":"BelComply协助跨境企业核查法国包装EPR、ADEME唯一识别号IDU、家庭包装与2027年工商业包装新体系，准备注册申报资料及授权代表评估，明确各阶段服务范围。",
+        "h1":"法国包装EPR、IDU注册及授权代表评估",
+        "lead":"BelComply帮助来自美国、英国及其他国家的企业识别法国包装EPR类别，准备IDU和申报资料，核查是否需要在法国设立的EPR授权代表。",
+        "answer_title":"法国包装EPR需要什么注册号？",
+        "answer":"法国相关EPR类别采用ADEME发放的唯一识别号IDU。应先明确生产者、包装类别和适用的获批准体系。家庭包装与新工商业包装体系须分别评估；法国IDU不能代替其他欧盟国家包装注册。",
+        "facts_heading":"法国包装EPR速览",
+        "facts_caption":"跨境卖家需要区分的IDU、回收体系及授权要求。",
+        "facts":[["官方编号","ADEME按适用EPR类别发放IDU。"],["家庭包装","核对家庭包装和纸类EPR（EMPAP）及适用生态组织。"],["工商业包装","扩展后的工商业包装EPR（EPRO）于2027年1月1日启动，需核查过渡及责任主体。"],["授权代表","法国环境法典L541-10-9-1规定适用的未在法国设立生产者书面委任法国代表，并有特定法定条件。"],["留存凭证","正确主体与类别、IDU、体系或获批准个体体系证明、申报及必要授权。"]],
+        "sections":[
+          {"id":"producer","heading":"法国销售中谁承担包装EPR？","paragraphs":["先厘清销售路径：英国零售商直接发货给法国消费者、美国品牌向法国批发商供货，或跨境卖家向法国企业终端用户销售，责任判断可能不同。核查适用类别的生产者、发票主体、投放包装的企业和最终用户，不能仅凭平台店名确定。","按包装层级收集商品包装、组合包装及配送包装，并在对应申报期间判断家庭包装与工商业包装类别。产品本身可能涉及其他EPR责任，不应把家庭包装IDU当成全部产品的合规证明。"]},
+          {"id":"idu","heading":"如何获得和核查法国IDU？","paragraphs":["<a href=\"#source-fr-idu\">ADEME官方IDU说明</a>区分生产者及登记路径。加入获批准生态组织的生产者通常由组织完成相应SYDEREP注册环节并转交IDU；获批准个体体系另有登记路径。办理前核查真正承担责任的主体和类别。","已有编号的企业可通过<a href=\"#source-fr-public\">ADEME生产者公开查询</a>核对主体、类别及状态，避免重复申请。部分过渡期资料可能暂时无法公开查询，查不到时需要查明原因，不能直接据此认定不存在有效注册。"]},
+          {"id":"professional","heading":"2027年法国工商业包装EPR新体系","paragraphs":["<a href=\"#source-fr-professional\">ADEME于2026年11月17日发布的通知</a>明确扩展后的工商业包装EPR（EPRO）自2027年1月1日启动。ADEME建议适用生产者在2026年底前做好加入安排；现有餐饮包装也有向新体系过渡的要求。这不是针对所有家庭包装卖家的统一截止日。","向法国餐饮、零售、仓储及其他企业终端用户提供包装商品的企业，应将相关重量与家庭配送分别统计。判断包装和收货方是否属于新范围，再核对生态组织或获批准个体体系路径。数据中保留过渡前后的区别，方便确认对应申报。"]},
+          {"id":"representation","heading":"境外卖家是否需要法国EPR授权代表？","paragraphs":["根据<a href=\"#source-fr-mandate\">法国环境法典L541-10-9-1条</a>，适用的未在法国设立生产者应书面委托在法国设立的代表。该条也规定：在满足L541-10-9条所涉法国当地责任主体承担相关义务等特定法定条件时，可视为满足要求。","不能仅凭使用Amazon、第三方仓库或法国经销商就断定满足条件。应提供准确的法律主体、委托及合同条款，确认所需路径。法国EPR委托不等同于产品安全或VAT代理。"]},
+          {"id":"cost","heading":"法国包装EPR费用、申报及报价需要的材料","paragraphs":["准备包装材料和重量、法国销量、现有IDU或生态组织记录、主体资料、预估销量及平台通知。环保费用根据适用体系的类别和费率计算，注册资料准备、申报及授权服务费用应另行区分。报价需要实际包装类别及服务范围。","核验时将IDU、主体、类别和支持文件统一归档，确认由谁申报及申报期间；具体申报日期以适用体系现行要求为准，平台提醒不必然等于法定截止日。"]}
+        ],
+        "scope_heading":"BelComply如何支持法国包装EPR？",
+        "faq_heading":"法国包装EPR常见问题",
+        "faq":[["已有家庭包装IDU，2027年能用于工商业包装吗？","不能仅凭已有IDU判断。应核实新工商业包装体系的适用类别及对应登记和申报义务。"],["不用平台卖家账号能查法国IDU吗？","可先使用ADEME公开生产者查询，核查主体和类别。资料缺失或处于过渡期时，应进一步确认。"],["法国IDU能用于德国或比利时吗？","不能替代其他国家的注册及体系证据。应按目的国核对。"]],
+        "guide":["post-amazon-epr-verification","Amazon EPR核验指南"],
+        "final_heading":"整理法国EPR与IDU需求。",
+        "final_copy":"告诉我们家庭或工商业销售路径、现有IDU及包装数据，以便确认服务范围。",
+        "coverage":"ADEME IDU、家庭包装、2027年工商业包装新体系及法国授权代表评估。"
+      }
+    },
+    {
+      "code":"NL",
+      "slug":"netherlands-packaging-epr",
+      "reviewed":"2026-11-28",
+      "sources":[
+        {"id":"nl-threshold","url":"https://www.verpact.nl/en/do-i-need-file-declaration","en":"Verpact — When to file a declaration","zh":"Verpact：何时需要提交包装申报"},
+        {"id":"nl-ppwr","url":"https://business.gov.nl/amendments/ppwr-imposes-stricter-requirements-packaging/","en":"Netherlands business portal — PPWR changes","zh":"荷兰政府企业门户：PPWR新要求"},
+        {"id":"nl-packaging","url":"https://business.gov.nl/regulations/packaging/","en":"Netherlands business portal — Packaging requirements","zh":"荷兰政府企业门户：包装要求"},
+        {"id":"nl-register","url":"https://green-forum.ec.europa.eu/green-business/packaging-and-packaging-waste-regulation-implementation/extended-producer-responsibility-obligations-eu-member-states-and-eea-countries-packaging-waste_en","en":"European Commission — National packaging EPR register and contact information","zh":"欧盟委员会：各国包装EPR登记及联系信息"},
+        {"id":"nl-plastic","url":"https://business.gov.nl/regulations/contribute-to-cleaning-up-plastic-litter-epr/","en":"Netherlands business portal — Single-use plastic litter contributions","zh":"荷兰政府企业门户：一次性塑料垃圾费用"}
+      ],
+      "en":{
+        "name":"Netherlands",
+        "title":"Netherlands Packaging EPR & Verpact Support | BelComply",
+        "description":"Assess Dutch packaging EPR, Verpact declarations, the 50,000 kg threshold, deposit and SUP exceptions, and representation for US, UK and other sellers.",
+        "h1":"Netherlands packaging EPR and Verpact declaration support",
+        "lead":"BelComply assists international sellers with Dutch packaging EPR assessment, Verpact declaration preparation, threshold and special-category checks, and scoping representation and registration where applicable.",
+        "answer_title":"Does every overseas seller need a Dutch packaging declaration?",
+        "answer":"The ordinary Dutch packaging contribution and reporting rules use a 50,000 kg annual threshold. Deposit and certain single-use plastic rules can apply at lower volumes. The threshold is not a blanket exemption from PPWR, national registration developments, or other EPR streams. Start by identifying the producer and packaging categories.",
+        "facts_heading":"Dutch packaging EPR at a glance",
+        "facts_caption":"Separate material volumes, special packaging and proof of registration.",
+        "facts":[["Scheme contact","Verpact — relevant packaging contribution and declaration route."],["Ordinary threshold","50,000 kg per year; confirm treatment near the boundary and applicable measurement with Verpact."],["Exceptions","Deposit packaging and certain single-use plastic categories can have obligations below the ordinary threshold."],["National registration","The European Commission's country summary describes the Dutch public packaging register as under development. Confirm the current route before relying on an account number."],["Representation","Assess the PPWR producer role, applicable national arrangements and written mandate for the actual selling route."]],
+        "sections":[
+          {"id":"producer","heading":"Who places packaging on the Dutch market?","paragraphs":["Create a Dutch-destination transaction record including the legal seller, importing or distribution entity, buyer type, and who supplies the packaging. A UK shop sending individual orders to Dutch consumers may have a different producer role from an American brand delivering goods to a Dutch distributor. The Dutch business portal’s <a href=\"#source-nl-ppwr\">PPWR update</a> identifies changes to the responsibilities of market participants. Check the new producer definition rather than relying only on historic supplier arrangements.","Count packaging for the relevant Dutch-market entity and period. Split the weight of packaging supplied with the product from outer cartons, cushioning, tape and other packaging added for delivery. If a local fulfilment provider supplies part of the packaging, collect the necessary data and check the respective responsibilities instead of assuming the warehouse handles all EPR obligations."]},
+          {"id":"threshold","heading":"Understanding the 50,000 kg Dutch packaging threshold","paragraphs":["The <a href=\"#source-nl-threshold\">Verpact declaration guidance</a> explains the ordinary packaging weight threshold and exceptions. For example, a small seller might model 4,000 kg of paper, 1,000 kg of plastic and 500 kg of other ordinary packaging for its annual Dutch sales. This example illustrates a calculation, not a determination that the seller has no obligations. Verify the relevant measurement and seek confirmation if your calculated total is near 50,000 kg.","Check for beverage packaging subject to a deposit system and the specified single-use plastic categories before applying the ordinary threshold. Separate these items in your inventory. The <a href=\"#source-nl-plastic\">government SUP guidance</a> explains separate obligations for specified products. Not every plastic shipping product qualifies as a specified SUP item; use the category definitions."]},
+          {"id":"registration","heading":"Verpact, registration evidence and the PPWR transition","paragraphs":["A Verpact agreement, account reference or declaration is evidence of a particular arrangement. It must not automatically be described as the national packaging producer-registration number. The <a href=\"#source-nl-register\">European Commission national EPR summary</a> describes the Dutch public packaging register as under development. Check the current national implementation and Verpact requirements before responding to a request for an official number.","If a platform such as bol asks for an EPR number or declaration, identify the destination, stream, legal entity, requested evidence type and effective date. Use the correct document or seek clarification; a number from a different Dutch EPR stream is not a substitute. Keep a record of the official guidance used, especially during a transition."]},
+          {"id":"representation","heading":"Does my US or UK business need Dutch EPR representation?","paragraphs":["PPWR and national implementation distinguish the producer from an authorised representative for extended producer responsibility. Determine whether the company is established in the Netherlands, whether it supplies Dutch end users, and which packaging it makes available. These facts also affect whether the cross-border representative provisions apply.","Do not equate a Dutch VAT registration, a postal address or warehouse with a formal EPR written mandate. For non-established producers, review the applicable Dutch route and representation arrangement before contracting a service. Our assessment identifies the questions for the mandate, including who holds records and performs reporting."]},
+          {"id":"documents","heading":"Prepare for Verpact reporting and a Dutch EPR quotation","paragraphs":["Share legal name and sales route, Dutch turnover or units where relevant to estimating packaging quantities, a material-level weight calculation, whether you sell beverage or designated SUP items, and existing Verpact correspondence. Validate material weights against product or packing specifications rather than guessing from total parcel weight. Retain records for the same reference period used in the declaration.","Where contributions apply, obtain the relevant current tariffs and category definitions. Request a service quote separately for assessment, preparation and any continuing declaration work or agreed representation. A low sales volume is a reason to calculate the position accurately, not to skip the producer classification or the documentation review."]}
+        ],
+        "scope_heading":"How BelComply can support Dutch packaging EPR",
+        "faq_heading":"Netherlands packaging EPR questions",
+        "faq":[["I sell less than 50,000 kg. Am I exempt from all packaging rules?","No blanket conclusion follows from that figure. Check special categories, registration developments, your actual producer status and the other packaging obligations."],["Is my Verpact customer number an official packaging EPR number?","An account reference should not automatically be described as national producer registration. The Dutch register situation and the requested proof must be checked."],["Does bol use the same EPR rule for every product?","Requirements depend on the market, category and current platform request. See our bol verification guide and confirm your packaging and any separate product streams."]],
+        "guide":["post-bol-epr-verification","bol EPR verification guide"],
+        "final_heading":"Calculate your Dutch packaging volume and obligations.",
+        "final_copy":"Share your annual material weights, Dutch sales route and Verpact status before deciding which registration or reporting service is appropriate.",
+        "coverage":"Verpact declarations, 50,000 kg threshold, deposit and SUP exceptions, plus registration and representation assessment."
+      },
+      "zh":{
+        "name":"荷兰",
+        "title":"荷兰包装EPR、Verpact申报及授权评估 | BelComply",
+        "description":"BelComply协助核对荷兰包装EPR、Verpact申报、五万公斤普通门槛、押金及一次性塑料特殊类别，并按销售路径评估生产者登记、授权代表和所需合规凭证。",
+        "h1":"荷兰包装EPR及Verpact申报服务",
+        "lead":"BelComply帮助跨境企业评估荷兰包装EPR、准备Verpact申报资料、核对重量门槛和特殊类别，并确认适用的登记和授权代表服务。",
+        "answer_title":"境外卖家都需要荷兰包装申报吗？",
+        "answer":"荷兰普通包装费用和申报规则采用每年50,000公斤门槛。押金包装及部分一次性塑料类别在较低重量也可能产生义务。该门槛不能视为对PPWR、国家登记新要求或其他EPR类别的全面豁免；应先明确生产者和包装类别。",
+        "facts_heading":"荷兰包装EPR速览",
+        "facts_caption":"分开核对材料重量、特殊包装及登记证据。",
+        "facts":[["体系入口","Verpact：适用的包装费用及申报路径。"],["普通门槛","每年50,000公斤；接近边界时向Verpact确认计算口径及适用要求。"],["特殊情形","押金包装及指定一次性塑料类别在低于普通门槛时也可能适用义务。"],["国家登记","欧盟委员会各国概要将荷兰包装公开登记系统列为开发中，提供编号前应确认现行路径。"],["授权代表","核对实际销售路径下的PPWR生产者角色、国内安排及书面委托。"]],
+        "sections":[
+          {"id":"producer","heading":"谁在荷兰市场投放包装？","paragraphs":["记录荷兰目的地的卖家法律主体、进口或经销企业、客户类型及包装提供方。英国店铺向荷兰消费者直发订单，与美国品牌向荷兰经销商供货，可能涉及不同生产者。根据<a href=\"#source-nl-ppwr\">荷兰政府企业门户的PPWR更新</a>，应按照现行生产者定义核查各方责任，不能只依赖旧安排。","按荷兰市场对应主体及期间计算包装重量，区分商品包装与配送纸箱、填充物、胶带等。第三方仓库提供部分包装时，收集相关数据并明确各方责任，不能假定仓库自动承担所有包装EPR。"]},
+          {"id":"threshold","heading":"如何理解50,000公斤普通包装门槛？","paragraphs":["<a href=\"#source-nl-threshold\">Verpact申报说明</a>介绍普通重量门槛和特殊情形。例如某卖家全年荷兰销售使用4,000公斤纸、1,000公斤塑料及500公斤其他普通包装。该例仅说明计算方法，并非判定卖家无合规义务。接近50,000公斤时，应核实计算范围及边界处理。","应用普通门槛前，先识别押金体系下的饮料包装及指定一次性塑料类别，并在资料中单独统计。<a href=\"#source-nl-plastic\">荷兰政府SUP说明</a>列出相关产品的独立义务。并非所有塑料配送包装都属于指定SUP类别，应按定义核查。"]},
+          {"id":"registration","heading":"Verpact凭证、生产者登记与PPWR过渡","paragraphs":["Verpact合同、账号或申报记录可证明相应安排，但不能自动当成国家包装生产者注册号。<a href=\"#source-nl-register\">欧盟委员会各国EPR概要</a>将荷兰包装公开登记系统列为开发中。应核实现行国内实施及Verpact要求，再答复关于官方编号的核验。","当bol等平台要求EPR编号或申报证明时，分别核对国家、类别、法律主体、凭证类型及有效日期。应使用对应证明或进一步向平台确认，不能借用荷兰其他EPR类别编号。过渡期间也应保存判断所用的官方说明。"]},
+          {"id":"representation","heading":"美国或英国企业需要荷兰EPR授权代表吗？","paragraphs":["PPWR及各国实施规则区分生产者与EPR授权代表。核查企业是否在荷兰设立、是否向荷兰最终用户销售，以及投放的包装类型，这些事实关系到跨境授权义务。","荷兰VAT号、邮寄地址或仓库不能自动成为正式EPR书面委托。境外责任企业应在确认服务合同前核查荷兰现行路径及代表安排。我们的评估可协助确定委托中需要明确的记录保管及申报责任。"]},
+          {"id":"documents","heading":"如何准备Verpact申报和荷兰EPR报价？","paragraphs":["整理主体及销售路径、荷兰销量或用于估算包装的件数、按材料统计的重量、饮料及指定SUP类别、现有Verpact资料。重量计算应参考商品和包装规格，不宜直接使用包裹总重量估算，保留对应期间的计算依据。","存在体系费用义务时，应核对现行费率和类别；评估、注册资料准备、持续申报及正式委托服务分别报价。销量较低只是需要准确计算的理由，并不能省略生产者及证明材料核查。"]}
+        ],
+        "scope_heading":"BelComply如何支持荷兰包装EPR？",
+        "faq_heading":"荷兰包装EPR常见问题",
+        "faq":[["低于50,000公斤就免除所有包装要求吗？","不能如此认定。还需核查特殊类别、登记新要求、实际生产者身份及其他包装义务。"],["Verpact客户号是官方包装EPR注册号吗？","账号不能自动等同国家生产者登记号，应核对荷兰登记现状及要求的证据类型。"],["bol所有商品适用同一EPR要求吗？","取决于目的国、商品类别及平台当前通知。可参考bol核验指南，并分别核查包装及其他产品类EPR。"]],
+        "guide":["post-bol-epr-verification","bol EPR核验指南"],
+        "final_heading":"核算荷兰包装重量和适用义务。",
+        "final_copy":"提供年度材料重量、荷兰销售路径和Verpact现状，确认适用的注册或申报服务。",
+        "coverage":"Verpact申报、50,000公斤门槛、押金与SUP特殊类别、登记及授权代表评估。"
+      }
+    },
+    {
+      "code":"IT",
+      "slug":"italy-packaging-epr",
+      "reviewed":"2026-11-28",
+      "sources":[
+        {"id":"it-conai","url":"https://www.conai.org/en/companies/","en":"CONAI — Information for companies","zh":"CONAI：企业包装义务信息"},
+        {"id":"it-guide","url":"https://www.conai.org/news-e-press/online-la-nuova-guida-alladesione-e-allapplicazione-del-contributo-ambientale-conai/","en":"CONAI — 2026 membership and environmental contribution guide","zh":"CONAI：2026年加入及环保费用指南"},
+        {"id":"it-declarations","url":"https://www.conai.org/en/companies/services-for-managing-consortium-obligations-and-business-opportunities/epr-fee/declaration-and-payment/","en":"CONAI — Declaration and payment","zh":"CONAI：申报与缴费说明"},
+        {"id":"it-renap","url":"https://www.renap.gov.it/it","en":"RENAP — National producer registers","zh":"RENAP：国家生产者登记门户"},
+        {"id":"it-register","url":"https://green-forum.ec.europa.eu/green-business/packaging-and-packaging-waste-regulation-implementation/extended-producer-responsibility-obligations-eu-member-states-and-eea-countries-packaging-waste_en","en":"European Commission — National packaging EPR register information","zh":"欧盟委员会：各国包装EPR登记信息"}
+      ],
+      "en":{
+        "name":"Italy",
+        "title":"Italy Packaging EPR & CONAI Support | BelComply",
+        "description":"BelComply helps overseas sellers assess Italian packaging EPR, CONAI membership and CAC declarations, producer-register evidence and representative scope.",
+        "h1":"Italy packaging EPR, CONAI and declaration support",
+        "lead":"Prepare your Italian packaging EPR obligations with BelComply. We help US, UK and other businesses assess the producer route, CONAI membership and environmental contribution (CAC) documentation, and the applicable registration and representation arrangements.",
+        "answer_title":"Is CONAI the Italian packaging EPR registration number?",
+        "answer":"CONAI is a key Italian packaging consortium route for relevant businesses. A CONAI membership or contribution record and a national packaging producer-registration number are different kinds of evidence. Assess your legal role, contribution arrangements and the evolving national registration rules before using an identifier for verification.",
+        "facts_heading":"Italy packaging EPR at a glance",
+        "facts_caption":"CONAI membership, contribution and producer-register evidence serve different purposes.",
+        "facts":[["Scheme and fees","CONAI route and material-related environmental contribution (CAC), or an applicable approved alternative route."],["Imported packages","Check the correct declaration method for imported packaging or packaged goods; ordinary and simplified methods may differ."],["Reporting","The applicable declaration frequency and method depend on the company's circumstances and contribution history."],["National register","RENAP lists operational registers; its packaging section must not be assumed live. The Commission country summary describes the packaging register as not yet operational."],["Representation","Review PPWR and national arrangements for the responsible producer and any applicable formal mandate."]],
+        "sections":[
+          {"id":"producer","heading":"Who is responsible for packaging placed on the Italian market?","paragraphs":["Map the sale and import chain, including the brand owner, the seller on the order, the importer, Italian distributor where relevant, and the end user. Identify the party responsible under the applicable Italian packaging rules. A business importing packaged goods for onward sale may need a different CONAI arrangement from an Italian packaging manufacturer. A UK or US company selling directly to end users should not assume a distributor or marketplace has acquired the producer responsibility.","Distinguish empty packaging sold to another company from packaged goods delivered to an Italian customer. Note packaging material, role in the distribution chain, quantities and whether a contribution has already been charged and evidenced. Use these details for the applicable route instead of duplicating charges or treating all imported stock as identical."]},
+          {"id":"conai","heading":"CONAI membership and the Italian environmental contribution (CAC)","paragraphs":["The <a href=\"#source-it-conai\">CONAI enterprise guidance</a> and <a href=\"#source-it-guide\">2026 guide</a> describe the obligations and contribution procedures. A membership record identifies an arrangement; it does not by itself demonstrate that contributions were accounted for correctly. If a previous supplier has paid a contribution, collect the accompanying evidence and check whether and how it affects your own role.","CONAI contribution rates and procedures depend on the packaging material and applicable categories. Separate paper, plastic, steel, aluminium, glass, wood and other relevant materials in the inventory. Category details can matter as much as total weight. Where an eligible alternative system applies, confirm its scope separately. There is no single reliable quoted CAC rate for every packaged product."]},
+          {"id":"declaration","heading":"Declaring imported packaging and packaged goods in Italy","paragraphs":["The <a href=\"#source-it-declarations\">CONAI declaration and payment guidance</a> distinguishes ordinary declarations from available simplified approaches. Companies should confirm eligibility for the chosen procedure. Prepare actual packaging quantities and material breakdowns for the ordinary route, together with the import or purchase information relevant to your declaration. Do not assume all simplified methods apply to every seller.","The declaration schedule also depends on the applicable procedure and contribution history, including arrangements for first-year members. Confirm your exact frequency and payment date with the current CONAI guidance before budgeting. Record who prepares the data, who approves it, which period it covers and how the contribution is evidenced on relevant documents."]},
+          {"id":"register","heading":"Italian EPR registration evidence, RENAP and overseas representation","paragraphs":["The national <a href=\"#source-it-renap\">RENAP portal</a> provides access to the currently listed producer registers. Separately, the <a href=\"#source-it-register\">European Commission national EPR summary</a> describes the Italian packaging producer register as not yet operational. Check for developments when a registration number is requested. Do not present a CONAI membership reference as a national packaging number without official confirmation, or conclude that existing contribution obligations are suspended.","For a non-established business, determine the applicable PPWR producer and representative route, national implementation and the current registration procedure. A formal appointment needs the appropriate conditions and written documentation. This review is particularly important for direct sales from Great Britain and the United States; a local tax registration or fulfilment arrangement does not automatically constitute an EPR mandate."]},
+          {"id":"documents","heading":"What to prepare for Italy EPR costs and verification","paragraphs":["Bring your company details, sales and import route, suppliers and invoices, packaging material weights, existing CONAI records and any platform notice. Identify whether the data is your own primary packaging, packaging already supplied with imported goods or shipping packaging you add. Existing contribution data should be reviewed before assuming that every amount has to be paid again.","Obtain the current contribution method and reporting frequency first. We can then quote the service scope for document preparation, declaration support and applicable representation. If a marketplace offers its own payment or verification arrangement, verify its terms and covered responsibilities separately; one platform service should not be assumed to cover sales through other channels."]}
+        ],
+        "scope_heading":"How BelComply can help with Italian packaging EPR",
+        "faq_heading":"Italy packaging EPR questions",
+        "faq":[["Can I give a CONAI membership reference as my Italian packaging registration number?","Check the kind of evidence requested. A consortium membership reference is not automatically the national producer registration; verify the current register and platform instructions."],["What is CAC?","The CONAI environmental contribution is related to packaging and its applicable material/category and procedures. It should be distinguished from a consultancy or representation fee."],["Can I stop declaring while the packaging register is being developed?","No such conclusion follows from a register's rollout. Confirm the existing membership, contribution, reporting and any relevant new requirements."]],
+        "guide":["post-ebay-epr-verification","eBay EPR verification guide"],
+        "final_heading":"Identify your Italian packaging and import route.",
+        "final_copy":"Send your sales route, CONAI status and material weights so we can assess Italy’s packaging EPR service scope.",
+        "coverage":"CONAI membership and CAC declarations, imported packaging data, producer-register and representation assessment."
+      },
+      "zh":{
+        "name":"意大利",
+        "title":"意大利包装EPR、CONAI与CAC申报服务 | BelComply",
+        "description":"BelComply协助跨境企业核对意大利包装EPR、CONAI会员、环保费用CAC及进口包装申报，并评估国家生产者登记与授权代表路径，区分体系凭证和实际合规责任。",
+        "h1":"意大利包装EPR、CONAI及申报服务",
+        "lead":"BelComply帮助美国、英国及其他企业确认意大利包装EPR责任主体、CONAI及环保费用CAC资料，并核对适用的登记和授权代表安排。",
+        "answer_title":"CONAI会员号就是意大利包装EPR注册号吗？",
+        "answer":"CONAI是意大利相关企业的重要包装体系路径。CONAI会员或缴费证明与国家包装生产者注册号属于不同证据。对外提供编号前，应核查生产者身份、缴费安排及国家登记系统进展。",
+        "facts_heading":"意大利包装EPR速览",
+        "facts_caption":"CONAI会员、环保费用及国家登记凭证用途不同。",
+        "facts":[["体系及费用","CONAI及按包装材料适用的环保费用CAC，或其他适用的获批准路径。"],["进口包装","核对进口包装或包装商品的申报方法，普通与简化路径可能不同。"],["申报频率","需依企业适用程序及历史费用情况确认。"],["国家登记","RENAP列出现行系统，不应假设包装登记已上线；欧盟委员会概要称意大利包装登记尚未运行。"],["授权代表","按PPWR及国内实施规则核查生产者及适用正式委托。"]],
+        "sections":[
+          {"id":"producer","heading":"谁负责投放到意大利市场的包装？","paragraphs":["梳理销售进口链条，包括品牌方、发票和订单卖家、进口主体、意大利经销商（如有）及最终用户。按适用规则识别包装责任方。进口包装商品后销售的企业与意大利包装制造商可能适用不同CONAI路径。美国或英国企业直接向终端用户供货时，不应假定经销商或平台已承担责任。","区分销售给企业的空包装和交付给意大利客户的包装商品。记录材料、交易角色、重量及环保费用是否已支付并留存证明，避免重复缴费或将全部进口产品视为同类。"]},
+          {"id":"conai","heading":"CONAI会员与环保费用CAC","paragraphs":["<a href=\"#source-it-conai\">CONAI企业说明</a>及<a href=\"#source-it-guide\">2026年指南</a>介绍加入体系及缴费程序。会员证明不代表已正确缴纳所有费用。如果供应商已支付相关费用，应收集凭证并核查其对自身义务的影响。","CAC费率及程序根据材料和适用类别不同而变化。按纸、塑料、钢、铝、玻璃、木材等材料统计，材料细分类别也会影响费用。若适用获批准替代体系，应单独核查覆盖范围；不存在适用于所有包装商品的单一固定CAC报价。"]},
+          {"id":"declaration","heading":"意大利进口包装与包装商品申报","paragraphs":["<a href=\"#source-it-declarations\">CONAI申报缴费指引</a>区分普通申报和适用的简化路径。先判断是否满足选择程序的条件；普通路径应准备实际重量及材料拆分、进口或采购相关信息。不能假设所有简化方式适用于任何卖家。","申报周期还取决于所用程序及历史环保费用，包括新会员安排。预算前按现行CONAI指引确认频率及缴费日期。保留数据整理人、审批人、申报期间及费用凭证等记录。"]},
+          {"id":"register","heading":"意大利生产者注册、RENAP与境外授权代表","paragraphs":["<a href=\"#source-it-renap\">RENAP国家门户</a>提供现行生产者登记系统入口。<a href=\"#source-it-register\">欧盟委员会各国EPR概要</a>称意大利包装生产者登记尚未运行。收到包装编号要求时先确认进展，不能未经核实将CONAI会员编号当作国家包装注册号，也不能据此认为现有CAC义务暂停。","未在当地设立企业应核查PPWR生产者及代表规则、国内实施和当前注册程序。正式授权需要满足适用条件并签署书面文件。美国、英国直销企业尤其需要区分；税务注册或物流安排不能自动构成EPR授权。"]},
+          {"id":"documents","heading":"意大利EPR费用评估和核验资料","paragraphs":["准备主体、销售及进口路径、供应商和发票、包装材料重量、现有CONAI文件及平台通知。区分自有商品包装、进口商品自带包装与另加配送包装，已有费用记录应先核实，不能直接认为必须再次缴纳。","先确认适用缴费方法及申报频率，再确定资料准备、申报及适用授权代表服务的报价。平台可能提供特定代付或核验安排，应单独核对条款及覆盖义务，不应假定某平台服务还覆盖其他渠道的销售。"]}
+        ],
+        "scope_heading":"BelComply如何支持意大利包装EPR？",
+        "faq_heading":"意大利包装EPR常见问题",
+        "faq":[["能用CONAI会员号作为意大利包装注册号吗？","应确认核验的证据类型。CONAI会员号并不自动等同国家生产者登记，须核对现行官方入口及平台要求。"],["CAC是什么？","CONAI环保费用，依包装材料、类别和适用程序计算，需与咨询及代表服务费区分。"],["包装国家登记尚在建设时可以不申报吗？","不能这样推断。仍需核查现有体系、环保费用、申报及新规则下的适用义务。"]],
+        "guide":["post-ebay-epr-verification","eBay EPR核验指南"],
+        "final_heading":"先确定意大利包装与进口路径。",
+        "final_copy":"提供销售路径、CONAI现状及材料重量，帮助我们核对意大利包装EPR服务。",
+        "coverage":"CONAI会员及CAC申报、进口包装资料、国家登记和授权代表评估。"
+      }
+    },
+    {
+      "code":"ES",
+      "slug":"spain-packaging-epr",
+      "reviewed":"2026-11-28",
+      "sources":[
+        {"id":"es-rpp","url":"https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/registro-productores-producto/registro-productores-producto-seccion-envases.html","en":"MITECO — Packaging producer register, annual reporting and updates","zh":"西班牙生态转型部MITECO：包装生产者登记、年度申报及最新通知"},
+        {"id":"es-decree","url":"https://www.boe.es/buscar/act.php?id=BOE-A-2022-22690","en":"Official Gazette (BOE) — Royal Decree 1055/2022","zh":"西班牙国家公报：1055/2022号包装皇家法令"},
+        {"id":"es-portal","url":"https://sede.miteco.gob.es/portal/site/seMITECO","en":"MITECO — Electronic administrative portal","zh":"MITECO电子政务门户"}
+      ],
+      "en":{
+        "name":"Spain",
+        "title":"Spain Packaging EPR, RPP & ENV Number | BelComply",
+        "description":"Get help assessing Spain packaging EPR, RPP/ENV registration, SCRAP scheme evidence, annual declarations and representative requirements for overseas sellers.",
+        "h1":"Spain packaging EPR registration, ENV number and representative support",
+        "lead":"BelComply helps international businesses scope Spanish packaging EPR registration, the ENV number, applicable collective-system arrangements, annual reporting and EPR representation.",
+        "answer_title":"Which number is used for Spain packaging EPR?",
+        "answer":"Spain's packaging section of the Product Producer Register (RPP) issues a registration identifier beginning ENV. The relevant producer must also meet applicable scheme and annual reporting obligations. For non-established producers directly supplying Spanish end users, review the Spanish authorised representative route.",
+        "facts_heading":"Spain packaging EPR at a glance",
+        "facts_caption":"Registration, scheme membership and reporting are separate requirements.",
+        "facts":[["Official register","MITECO: Registro de Productores de Producto (RPP), packaging section. The ENV number is assigned to the registered producer."],["Scheme categories","Domestic, commercial and industrial packaging; identify the approved individual or collective (SCRAP) route for each applicable category."],["Representation","Assess the Spanish-established representative requirement and written authorisation for non-established direct-to-end-user producers."],["2026 data window","2 January–31 March 2027 inclusive, as announced by MITECO for annual RPP reporting of 2026 packaging data."],["Proof","ENV record, entity and category, applicable SCRAP certificate or individual-system records, reporting evidence and mandate if needed."]],
+        "sections":[
+          {"id":"producer","heading":"When does a US or UK seller need Spain packaging EPR?","paragraphs":["Follow the transaction into Spain: identify the seller, importer or distributor, the intended customer and which party places the packaged goods on the market under the applicable rules. Direct sales into Spain are not necessarily treated in the same way as a wholesale delivery to a Spanish business that resells the goods. Record the exact entity involved and separate different sales routes if you operate more than one.","Spain’s <a href=\"#source-es-decree\">Royal Decree 1055/2022</a> is a key national packaging framework; PPWR changes the producer definition from 12 August 2026. MITECO provides updated examples for affected categories. Check your current role before reusing historic data, especially for transport, service and primary-production packaging."]},
+          {"id":"registration","heading":"RPP registration and the Spanish ENV number","paragraphs":["Use the <a href=\"#source-es-rpp\">MITECO packaging register guidance</a> to identify the appropriate registration process. The assigned ENV number follows the pattern ENV/registration year/nine-digit counter. It must be used on the transaction documents prescribed for the relevant producer. Record the legal name and categories linked to the registration rather than asking another company to lend its number.","If you have an existing ENV number, check the producer record against the publicly available MITECO information and confirm any recent changes. Public lists may not reflect updates immediately. The producer register shows registration information and does not by itself prove that every scheme payment or declaration has been completed."]},
+          {"id":"scrap","heading":"SCRAP, household packaging and commercial or industrial packaging","paragraphs":["Spanish packaging EPR also requires appropriate arrangements through an individual or collective extended producer responsibility system. A collective scheme (SCRAP) must be authorised for the relevant packaging category. Assess domestic, commercial and industrial packaging separately, and distinguish single-use from reusable packaging where applicable. MITECO describes the existing commercial and industrial obligations and the requirement to supply the corresponding membership evidence.","Collect the relevant scheme certificates and keep them aligned with the categories recorded at RPP. A collective system cannot automatically submit a producer’s national declaration without the appropriate authorisation. Check reporting powers separately through the Spanish administrative process, including the official electronic portal if required. Scheme membership alone does not prove this power was granted."]},
+          {"id":"deadline","heading":"Spain's 2026 packaging data: 2027 declaration window","paragraphs":["The <a href=\"#source-es-rpp\">MITECO annual-reporting notice</a> sets the filing period for 2026 data at 2 January through 31 March 2027, inclusive. This is the national packaging register reporting window, not a universal deadline for every SCRAP or online marketplace request.","The producer definition changed on 12 August 2026. For affected packaged goods, a producer responsible throughout the year reports the appropriate full-year quantities; if the business stopped being responsible at the change, the relevant reporting period ends on 11 August. If responsibility began at the change, the relevant period starts on 12 August. Transport, service and primary-production packaging have their own cases in MITECO's update. Keep separately dated material quantities and verify the correct scenario before filing."]},
+          {"id":"representation","heading":"Spain EPR authorised representative and quote preparation","paragraphs":["For a non-established producer that directly supplies Spanish end users, review the Spanish-established representative requirement under the applicable national framework and PPWR. Identify the actual responsible entity, whether it has an establishment in Spain, and who is authorised to register or file its declarations. A formal representation mandate and any administrative authorisation should be documented separately from a marketplace agreement or VAT registration.","Prepare your business identity, routes into Spain, brand and product categories, packaging weights by material and category, current ENV and scheme evidence, declaration periods and any marketplace notice. Contribution rates depend on the applicable scheme and packaging characteristics. A service quote should specify registration preparation, ongoing reporting work, scheme costs and any required mandate without conflating them."]}
+        ],
+        "scope_heading":"How BelComply supports Spanish packaging EPR",
+        "faq_heading":"Spain packaging EPR questions",
+        "faq":[["Can I use the ENV number of my Spanish distributor?","First identify the legal producer for your particular sales route. Another party's registration is not automatically evidence of your business's obligations."],["Does a SCRAP certificate replace the ENV registration?","No. A scheme certificate and the national register number are distinct items. Verify the producer record, scheme coverage and reporting separately."],["When is 2026 Spanish packaging data due?","The MITECO RPP reporting window is 2 January to 31 March 2027 inclusive. Confirm how the 12 August 2026 change in producer definitions affects your data and any separate scheme schedules."]],
+        "guide":["post-etsy-epr-verification","Etsy EPR verification guide"],
+        "final_heading":"Prepare your Spanish registration and reporting requirements.",
+        "final_copy":"Send us your legal entity, ENV status, sales route and packaging categories to identify the correct service.",
+        "coverage":"MITECO RPP/ENV, SCRAP evidence, domestic/commercial/industrial packaging and annual declaration assessment."
+      },
+      "zh":{
+        "name":"西班牙",
+        "title":"西班牙包装EPR、RPP及ENV编号服务 | BelComply",
+        "description":"BelComply协助核查西班牙包装EPR、MITECO RPP登记及ENV编号、SCRAP体系证明、2026年度包装申报窗口与境外企业授权代表要求，按销售路径制定服务方案。",
+        "h1":"西班牙包装EPR注册、ENV编号及授权代表评估",
+        "lead":"BelComply帮助跨境企业核对西班牙包装EPR注册、ENV编号、回收体系、年度申报及正式授权代表义务。",
+        "answer_title":"西班牙包装EPR使用什么注册号？",
+        "answer":"西班牙产品生产者登记系统RPP的包装类别发放以ENV开头的注册编号。适用生产者还须履行回收体系和年度申报义务。未在西班牙设立且直接向当地最终用户供货的生产者应核查西班牙授权代表路径。",
+        "facts_heading":"西班牙包装EPR速览",
+        "facts_caption":"国家注册、体系参与及年度申报是不同要求。",
+        "facts":[["官方注册","MITECO的RPP包装类别，ENV号对应生产者主体。"],["体系分类","家庭、商业及工业包装；分别确认获批准的个体体系或集体体系SCRAP。"],["授权代表","未在西班牙设立、直销最终用户的责任企业，应核查当地授权代表及书面委托要求。"],["2026数据申报窗口","MITECO公告：2027年1月2日至3月31日（含当日）进行RPP年度申报。"],["留存凭证","ENV登记、主体及分类、对应SCRAP证明或个体体系记录、申报及必要授权。"]],
+        "sections":[
+          {"id":"producer","heading":"美国或英国卖家什么时候需要西班牙包装EPR？","paragraphs":["核查交易进入西班牙的路径，包括卖家、进口商或经销方、客户类型以及根据现行规则由谁首次投放包装商品。直接向西班牙销售与批发给当地企业后转售可能有不同生产者，应确认准确法律主体并区分不同销售路径。","<a href=\"#source-es-decree\">1055/2022号皇家法令</a>是西班牙主要包装规则之一；PPWR自2026年8月12日起带来生产者定义变化，MITECO公布受影响类别的示例。特别是运输、服务及初级生产包装，沿用历史资料前应核查现行角色。"]},
+          {"id":"registration","heading":"RPP注册和西班牙ENV编号","paragraphs":["依据<a href=\"#source-es-rpp\">MITECO包装登记说明</a>确认注册路径。ENV编号采用ENV/注册年份/九位顺序号的形式；应在规则规定的相关交易文件中使用。应登记实际生产者并核对所涉分类，而非使用他人编号。","已有ENV号时可通过MITECO公开资料核对主体及最新变更，公开名单可能有更新延迟。生产者登记记录不代表所有体系费用及年度申报已经完成。"]},
+          {"id":"scrap","heading":"SCRAP与家庭、商业及工业包装","paragraphs":["西班牙包装EPR还涉及个体或集体生产者责任体系。集体体系SCRAP须获得对应包装类别的许可，分别确认家庭、商业和工业包装，并在适用时区分一次性和可重复使用包装。MITECO明确既有商业、工业包装义务及体系证明要求。","收集对应类别的体系证明，并与RPP登记类别保持一致。集体体系未取得适当授权时，不能自动代生产者办理国家申报；必要时通过电子政务路径办理行政授权。会员证书不能代替该项授权。"]},
+          {"id":"deadline","heading":"2026年度西班牙包装申报：2027年窗口","paragraphs":["<a href=\"#source-es-rpp\">MITECO年度申报通知</a>明确2026年包装数据申报窗口为2027年1月2日至3月31日（含当日）。这属于国家RPP包装数据申报，并非所有SCRAP或电商平台统一截止日。","生产者定义于2026年8月12日发生变化。针对受影响的包装商品，全年持续为生产者的主体申报相应全年数据；变化后不再承担责任的主体，相关期间截至8月11日；变化后才成为生产者的主体，相关期间从8月12日开始。运输、服务及初级生产包装另有具体情形。申报前按日期留存材料重量并核实适用情况。"]},
+          {"id":"representation","heading":"西班牙EPR授权代表及报价资料准备","paragraphs":["未在西班牙设立且直接向当地最终用户供货的生产者，应根据国内适用规则及PPWR确认当地代表要求。核对实际责任主体、是否在当地设立及谁获准注册和申报；正式EPR委托及行政授权应与平台协议或VAT注册分开。","准备企业主体、西班牙销售路径、品牌及类别、按材料和分类的包装重量、现有ENV及体系凭证、申报期间和平台通知。体系费率依据体系和包装特点而定；报价中应分别确认注册准备、后续申报、体系费用及必要委托。"]}
+        ],
+        "scope_heading":"BelComply如何支持西班牙包装EPR？",
+        "faq_heading":"西班牙包装EPR常见问题",
+        "faq":[["可以使用西班牙经销商的ENV号吗？","需先确认该销售路径的法定生产者；他人登记不能自动成为你企业履责的证据。"],["SCRAP会员证可以代替ENV登记吗？","不能。体系证书和国家登记编号是不同证据，应分别核对生产者、覆盖范围及申报。"],["2026年度西班牙包装数据什么时候申报？","MITECO的RPP申报窗口为2027年1月2日至3月31日（含当日）。应核查2026年8月12日生产者角色变化对数据的影响，以及体系独立日期。"]],
+        "guide":["post-etsy-epr-verification","Etsy EPR核验指南"],
+        "final_heading":"准备西班牙包装注册和申报需求。",
+        "final_copy":"提供企业主体、ENV现状、销售路径和包装类别，确认下一步服务范围。",
+        "coverage":"MITECO RPP/ENV、SCRAP凭证、家庭/商业/工业包装及年度申报评估。"
+      }
+    }
+  ]
+}

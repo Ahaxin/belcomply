@@ -1,37 +1,38 @@
 {
-  "checked_at_utc": "2026-11-17T12:59:16.369379+00:00",
-  "source_commit": "7030365de5367cb0c71691d337e00a324840ae05",
+  "checked_at_utc": "2026-11-28T18:57:04.900378+00:00",
+  "source_commit": "2c13b08dfbb32ec6cadebe77779af9b801db6da2",
   "source_note": "Checks the working tree, including changes not yet committed; source_commit identifies the base HEAD.",
   "scope": "Local source validation only; not live HTTP or indexing/AI acceptance",
-  "canonical_pages": 84,
+  "canonical_pages": 142,
   "errors": [],
   "warnings": [
     "https://belcomply.com/zh/about: description length 155 (editorial review only)",
+    "https://belcomply.com/zh/contact: description length 153 (editorial review only)",
     "https://belcomply.com/zh/faq: description length 156 (editorial review only)",
     "https://belcomply.com/zh/: description length 157 (editorial review only)"
   ],
-  "permanent_alias_rules": 91,
+  "permanent_alias_rules": 149,
   "language_reachability": {
     "en": {
-      "reachable": 42,
+      "reachable": 71,
       "unreachable": []
     },
     "zh-CN": {
-      "reachable": 42,
+      "reachable": 71,
       "unreachable": []
     }
   },
   "schema_page_counts": {
-    "BreadcrumbList": 82,
     "AboutPage": 2,
-    "Organization": 84,
+    "Organization": 142,
+    "BreadcrumbList": 140,
     "ItemList": 2,
     "CollectionPage": 2,
     "ContactPage": 2,
-    "WebPage": 78,
+    "WebPage": 136,
     "FAQPage": 6,
-    "Article": 50,
-    "Service": 20
+    "Article": 54,
+    "Service": 74
   },
   "Product_policy": "Quoted compliance services use Service, per user approval; no fabricated Product offers.",
   "unproven": [
