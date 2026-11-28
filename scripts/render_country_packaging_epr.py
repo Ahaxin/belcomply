@@ -11,6 +11,7 @@ from html import escape
 import json
 from pathlib import Path
 import re
+from render_site_navigation import ASSETS, render_header
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path(__file__).with_name("country_packaging_epr.json")
@@ -102,14 +103,10 @@ def official_source_links(country, lang):
     return "<ul>" + "\n".join(links) + "</ul>"
 
 
-def shell(lang, alternate):
+def shell(lang, current, alternate):
     base = read(f"{lang}/packaging-epr.html")
-    header = re.search(r'<header class="site-header">.*?</header>', base, re.S).group()
     footer = re.search(r'<footer class="site-footer site-footer--grouped">.*?</footer>', base, re.S).group()
-    other = "zh" if lang == "en" else "en"
-    header = require_once(header, f'class="lang-switch" href="/{other}/packaging-epr"',
-                          f'class="lang-switch" href="{alternate}"', f"{lang} header")
-    return header, footer
+    return render_header(lang, current, alternate), footer
 
 
 def country_nav(countries, lang, current=None, compact=False):
@@ -159,8 +156,8 @@ def render(country, lang, countries):
 <link rel="canonical" href="{url}"><link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="zh-CN" href="{zh_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="BelComply"><meta property="og:title" content="{title}"><meta property="og:description" content="{description}"><meta property="og:url" content="{url}"><meta property="og:locale" content="{label('en_US','zh_CN')}"><meta property="og:locale:alternate" content="{label('zh_CN','en_US')}">
 <meta property="og:image" content="{BASE}/logo.png"><meta property="og:image:alt" content="BelComply"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{BASE}/logo.png">
-<link rel="icon" type="image/png" href="/logo.png"><link rel="stylesheet" href="/assets/css/site.css"><script type="application/ld+json">{schema}</script></head><body>'''
-    header, footer = shell(lang, alternate)
+<link rel="icon" type="image/png" href="/logo.png"><link rel="stylesheet" href="/assets/css/site.css"><script type="application/ld+json">{schema}</script>{ASSETS}</head><body>'''
+    header, footer = shell(lang, path_for(country, lang), alternate)
     fact_rows = "\n".join(f'<tr><th scope="row">{escape(k)}</th><td>{v}</td></tr>' for k, v in d["facts"])
     sections = "\n".join(f'<h2 id="{escape(section["id"])}">{escape(section["heading"])}</h2>\n' +
                          "\n".join(f"<p>{p}</p>" for p in section["paragraphs"])
