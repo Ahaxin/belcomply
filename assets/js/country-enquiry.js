@@ -22,4 +22,13 @@
   message.value = zh
     ? `咨询国家：${countries[code][1]}\n需求：包装 EPR 注册、申报及授权代表评估\n\n`
     : `Destination: ${countries[code][0]}\nEnquiry: packaging EPR registration, reporting and representation assessment\n\n`;
+  if (code !== 'BE' || !window.location.hash) return;
+  const context = new URLSearchParams(window.location.hash.slice(1));
+  const year = context.get('year');
+  const scheme = {fost: 'Fost Plus', valipac: 'Valipac'}[context.get('scheme')];
+  const materials = context.getAll('material');
+  if (!/^\d{4}$/.test(year) || typeof scheme !== 'string' || !materials.length || materials.length > 12) return;
+  if (!materials.every(item => item.length <= 160 && /^[^\r\n]+: [\d.e+-]+ kg$/.test(item))) return;
+  message.value += [zh ? `包装年度：${year}` : `Packaging year: ${year}`,
+    zh ? `回收体系：${scheme}` : `Scheme: ${scheme}`, ...materials].join('\n') + '\n';
 })();

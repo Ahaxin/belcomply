@@ -13,6 +13,9 @@
   const example = form.querySelector('[data-load-example]');
   const reset = form.querySelector('[data-reset-fees]');
   const note = form.querySelector('[data-fee-note]');
+  const quoteLink = form.querySelector('[data-quote-link]');
+  const quoteBase = quoteLink.getAttribute('href');
+  const defaultQuoteLabel = quoteLink.textContent;
   const money = new Intl.NumberFormat(zh ? 'zh-CN' : 'en-GB', {style:'currency',currency:'EUR'});
   let nextId = 0;
 
@@ -28,6 +31,7 @@
 
   function update() {
     const rates = new Map(options().map(r => [r.id,r]));
+    const materials = [];
     let sum=0, weights=0, valid=true, entered=false;
     [...lines.children].forEach(line => {
       const selected = rates.get(line.querySelector('select').value);
@@ -42,9 +46,18 @@
       }
       if (!selected || raw==='') {cost.textContent='—'; return;}
       const lineAmount=amount(kg,selected.rate,selected.unit);
+      if (kg > 0) materials.push(`${selected.name}: ${kg} kg`);
       sum+=lineAmount; weights+=kg; cost.textContent=money.format(lineAmount);
     });
     total.textContent = valid && entered ? money.format(sum) : '—';
+    quoteLink.href = quoteBase;
+    quoteLink.textContent = defaultQuoteLabel;
+    if (valid && materials.length) {
+      const context = new URLSearchParams({year: year.value, scheme: scheme.value});
+      for (const material of materials) context.append('material', material);
+      quoteLink.href = quoteBase + '#' + context.toString();
+      quoteLink.textContent = t('Request a quote using these weights →', '按这些材料重量申请报价 →');
+    }
     summary.textContent = !valid ? t('Enter a valid weight (0 to 1 billion kg) for each selected material.','请输入有效重量（0至10亿公斤）。') : entered ? t(`${weights.toLocaleString('en-GB',{maximumFractionDigits:3})} kg × applicable rates; rounded at the total.`,`${weights.toLocaleString('zh-CN',{maximumFractionDigits:3})} 公斤，按各适用费率计算后汇总。`) : t('Enter the annual Belgian packaging weight to estimate.','请输入投放比利时市场的年度包装重量。');
     note.textContent = scheme.value==='valipac' ? t('Valipac publishes rates per tonne; entered kg are converted to tonnes. Its minimum financing contribution and other charges are excluded.','Valipac按吨计费，填写的公斤数将转换为吨。不含最低缴费及其他费用。') : t('Fost Plus rates are per kg, excluding VAT. Classification, minimum contributions, litter levy and other charges may change the actual invoice.','Fost Plus按公斤计费，不含增值税。材料分类、最低缴费、垃圾税及其他费用可能影响实际账单。');
     add.disabled=lines.children.length>=12;
