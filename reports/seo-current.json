@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-10T20:17:42.160801+00:00",
-  "source_commit": "3a92b5159ad03bd55ef501a8e3d29b279db7e0ab",
+  "checked_at_utc": "2026-12-10T20:26:20.086493+00:00",
+  "source_commit": "36bd3f27fa64ba0d98cf69e51b90686df078d247",
   "source_note": "Checks the working tree, including changes not yet committed; source_commit identifies the base HEAD.",
   "scope": "Local source validation only; not live HTTP or indexing/AI acceptance",
   "canonical_pages": 142,
@@ -23,9 +23,9 @@
     }
   },
   "schema_page_counts": {
-    "AboutPage": 2,
-    "Organization": 142,
     "BreadcrumbList": 140,
+    "Organization": 142,
+    "AboutPage": 2,
     "CollectionPage": 2,
     "ItemList": 2,
     "ContactPage": 2,

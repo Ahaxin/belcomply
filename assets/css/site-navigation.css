@@ -1,4 +1,29 @@
 /* Shared site navigation, including the older noindex thank-you pages. */
+.site-footer__discovery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  border-top: 1px solid rgba(255,255,255,.16);
+}
+.site-footer__ai {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+.site-footer__discovery-label { color: #fff; font-weight: 600; }
+.site-footer .site-footer__discovery a { color: #e3cb95; padding: 8px 0; }
+.site-footer .site-footer__discovery a:hover,
+.site-footer .site-footer__discovery a:focus-visible { color: #fff; text-decoration: underline; }
+.site-footer .site-footer__discovery .site-footer__favorite {
+  border: 1px solid rgba(227,203,149,.4);
+  border-radius: 6px;
+  padding: 8px 12px;
+}
 .site-header .site-header__inner--primary {
   position: relative;
   height: 78px;
