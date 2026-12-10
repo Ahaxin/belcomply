@@ -409,12 +409,14 @@
   </url>
   <url>
     <loc>https://belcomply.com/en/gpsr</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://belcomply.com/en/gpsr" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://belcomply.com/zh/gpsr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://belcomply.com/en/gpsr" />
   </url>
   <url>
     <loc>https://belcomply.com/zh/gpsr</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://belcomply.com/en/gpsr" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://belcomply.com/zh/gpsr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://belcomply.com/en/gpsr" />
