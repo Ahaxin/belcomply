@@ -1,6 +1,13 @@
-// Optional country context for EPR enquiries. Never submits or changes the form.
+// Add context and a source label to the existing enquiry form.
 (() => {
   const params = new URLSearchParams(window.location.search);
+  const form = document.querySelector('form.form-grid');
+  if (!form) return;
+  const source = form.elements.namedItem('enquiry_source');
+  const linkSource = params.get('source');
+  if (source && ['belgium-packaging-service', 'registration-guide', 'gpsr-service'].includes(linkSource)) {
+    source.value = linkSource;
+  }
   if (params.get('service') !== 'packaging-epr') return;
   const countries = {
     BE: ['Belgium', '比利时'], DE: ['Germany', '德国'], FR: ['France', '法国'],
@@ -16,12 +23,15 @@
   };
   const code = params.get('country');
   if (!Object.prototype.hasOwnProperty.call(countries, code)) return;
-  const message = document.querySelector('form.form-grid textarea#message');
-  if (!message || message.value.trim() !== '') return;
+  const message = form.querySelector('textarea#message');
+  if (!message) return;
+  const hasDraft = message.value.trim() !== '';
   const zh = document.documentElement.lang.startsWith('zh');
-  message.value = zh
-    ? `咨询国家：${countries[code][1]}\n需求：包装 EPR 注册、申报及授权代表评估\n\n`
-    : `Destination: ${countries[code][0]}\nEnquiry: packaging EPR registration, reporting and representation assessment\n\n`;
+  if (!hasDraft) {
+    message.value = zh
+      ? `咨询国家：${countries[code][1]}\n需求：包装 EPR 注册、申报及授权代表评估\n\n`
+      : `Destination: ${countries[code][0]}\nEnquiry: packaging EPR registration, reporting and representation assessment\n\n`;
+  }
   if (code !== 'BE' || !window.location.hash) return;
   const context = new URLSearchParams(window.location.hash.slice(1));
   const year = context.get('year');
@@ -29,6 +39,8 @@
   const materials = context.getAll('material');
   if (!/^\d{4}$/.test(year) || typeof scheme !== 'string' || !materials.length || materials.length > 12) return;
   if (!materials.every(item => item.length <= 160 && /^[^\r\n]+: [\d.e+-]+ kg$/.test(item))) return;
+  if (source) source.value = 'belgium-packaging-calculator';
+  if (hasDraft) return;
   message.value += [zh ? `包装年度：${year}` : `Packaging year: ${year}`,
     zh ? `回收体系：${scheme}` : `Scheme: ${scheme}`, ...materials].join('\n') + '\n';
 })();
