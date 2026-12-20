@@ -5,7 +5,11 @@
   if (!form) return;
   const source = form.elements.namedItem('enquiry_source');
   const linkSource = params.get('source');
-  if (source && ['belgium-packaging-service', 'registration-guide', 'gpsr-service'].includes(linkSource)) {
+  const knownSources = [
+    'belgium-packaging-service', 'registration-guide', 'gpsr-service',
+    'belgium-epr-representative', 'us-companies', 'uk-sellers'
+  ];
+  if (source && knownSources.includes(linkSource)) {
     source.value = linkSource;
   }
   if (params.get('service') !== 'packaging-epr') return;
@@ -28,9 +32,13 @@
   const hasDraft = message.value.trim() !== '';
   const zh = document.documentElement.lang.startsWith('zh');
   if (!hasDraft) {
+    const mandate = code === 'BE' && linkSource === 'belgium-epr-representative';
+    const enquiry = mandate
+      ? ['Packaging EPR representative mandate and reporting scope', '包装 EPR 授权代表委任及申报分工']
+      : ['packaging EPR registration, reporting and representation assessment', '包装 EPR 注册、申报及授权代表评估'];
     message.value = zh
-      ? `咨询国家：${countries[code][1]}\n需求：包装 EPR 注册、申报及授权代表评估\n\n`
-      : `Destination: ${countries[code][0]}\nEnquiry: packaging EPR registration, reporting and representation assessment\n\n`;
+      ? `咨询国家：${countries[code][1]}\n需求：${enquiry[1]}\n\n`
+      : `Destination: ${countries[code][0]}\nEnquiry: ${enquiry[0]}\n\n`;
   }
   if (code !== 'BE' || !window.location.hash) return;
   const context = new URLSearchParams(window.location.hash.slice(1));
